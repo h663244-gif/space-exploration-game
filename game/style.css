@@ -1,0 +1,24 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #04061a; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, sans-serif;
+  color: #eef4ff;
+}
+.stage { width: min(1280px, 100vw); }
+#chart {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #05081a;
+  cursor: crosshair;
+}
+.hint {
+  margin: 8px 4px 0;
+  font-size: 15px;
+  color: #9fb0d4;
+  text-align: center;
+}
